@@ -9,7 +9,7 @@
 
 > Former AI Software Engineering Trainee at **Nebius** (Amsterdam), now studying Multiplatform Software Development in Spain.
 
-[LinkedIn](https://www.linkedin.com/in/josegonzalezal) · [ORCID](https://orcid.org/0009-0003-1041-221X) · Spanish (native) · English (full professional)
+[LinkedIn](https://www.linkedin.com/in/josegonzalezal) · [ORCID](https://orcid.org/0009-0003-1041-221X) · Spanish (native) · English (C1)
 
 <br clear="right">
 
