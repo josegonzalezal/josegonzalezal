@@ -1,74 +1,93 @@
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c770c904-2fae-430f-a8ae-7de2468d7f2c" alt="Portrait of José" width="200">
+</p>
+
 # Hi, I'm José :wave:
 
-Aspiring **AI software engineer** focused on *LLM applications*, *agent architectures* and *secure, clean backends*.
+**AI software engineer in the making**, focused on LLM applications, agent architectures and secure backends.
 
-> "The best way to predict the future is to invent it." — Alan Kay
+> Former AI Software Engineering Trainee at **Nebius** (Amsterdam), now studying Multiplatform Software Development in Spain.
 
----
+[LinkedIn](https://www.linkedin.com/in/josegonzalezal) · [ORCID](https://orcid.org/0009-0003-1041-221X) · Spanish (native) · English (full professional)
 
-## :bust_in_silhouette: About me
-
-- :mortar_board: Higher Vocational student in **Multiplatform Software Development** (Spain)
-- :briefcase: Former **AI Software Engineering Trainee** at **Nebius** (June–August 2026, Amsterdam)
-- :lock: Interested in applied AI, agent architectures and backend development
-- :speech_balloon: Spanish (native) · English (full professional)
+<br clear="right">
 
 ---
 
 ## :briefcase: Experience
 
-### AI Software Engineering Trainee — Nebius
+### AI Software Engineering Trainee · Nebius
 
 *June–August 2026 · Amsterdam*
 
-Built a production AI application using:
+Built a production AI application, working on prompt and retrieval design, observability and a reproducible local development stack (Docker, WSL2).
 
-- **AWS Bedrock** (Amazon Nova for generation and embeddings)
-- **Next.js / TypeScript** for the frontend
-- **Supabase** for data and authentication
-- **Trigger.dev** for background jobs
-- **Langfuse** for tracing and evaluation
-
-Day-to-day work included prompt and retrieval design, observability, and keeping the local development stack (Docker, WSL2) reproducible.
+| Layer | Technology |
+| :--- | :--- |
+| Generation and embeddings | AWS Bedrock (Amazon Nova) |
+| Frontend | Next.js, TypeScript |
+| Data and authentication | Supabase |
+| Background jobs | Trigger.dev |
+| Tracing and evaluation | Langfuse |
 
 ---
 
 ## :hammer_and_wrench: Projects
 
-### Multi-agent assistant
+### :robot: Multi-agent assistant
 
-A two-phase agent pattern: a fast model gathers and structures information, and a stronger model audits the draft before it is returned. It is implemented in two ways:
+A two-phase agent pattern: a fast model gathers and structures information, then a stronger model audits the draft before it is returned.
 
-1. As **Claude Code subagents** (`CLAUDE.md` + `.claude/agents/`, synced with Git).
-2. As a portable single-model system prompt that runs unchanged across Claude Projects and other providers.
+- Runs as **Claude Code subagents** (`CLAUDE.md` + `.claude/agents/`, synced with Git).
+- Also ships as a portable single-model system prompt for Claude Projects and other providers.
 
-### Palimpsest
+### :lock: Palimpsest
 
-Password-based encryption and image steganography. It uses AES-256-GCM for the payload and LSB embedding in PNG files, with a Next.js/Supabase backend holding a server-side *pepper*, so the ciphertext alone is not enough to recover the message.
+Password-based encryption hidden inside images.
 
-### Ghost Font
+- **AES-256-GCM** encrypts the payload, and **LSB embedding** hides it in PNG files.
+- A Next.js/Supabase backend holds a server-side *pepper*, so the ciphertext alone is not enough to recover the message.
 
-Animated steganographic text rendering: characters are encoded as directional motion inside a field of binary noise, readable only while in motion.
+### :ghost: Ghost Font
+
+Animated steganographic text: characters are encoded as directional motion inside a field of binary noise, readable only while moving.
 
 ---
 
-## :books: Education & Certifications
+## :toolbox: Stack
 
-### Education
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` `JavaScript` `Python` `SQL` `C` `C++` `HTML/CSS` |
+| **AI and LLMs** | AWS Bedrock, Claude API, Model Context Protocol, agent orchestration, RAG and embeddings, prompt engineering, Langfuse |
+| **Backend and data** | Next.js, Flask, Supabase, PostgreSQL, SQLite, Trigger.dev |
+| **Infrastructure and tooling** | Git, Docker, Linux / WSL2, command line |
+| **Foundations** | Machine learning, neural networks, NLP, computer vision, reinforcement learning (CS50AI coursework) |
 
-- **SaFa Tech Valladolid** — Higher Vocational Training, Multiplatform Software Development (2026–present)
-- **Centro de Formación Profesional María Auxiliadora, Salesianas León** — Higher Vocational Training, Multiplatform Software Development (2024–2026)
+---
 
-### Verified certifications
+## :mortar_board: Education
 
-- [CS50x: Introduction to Computer Science](https://courses.edx.org/certificates/89b65df8f89442ee8d0baf5ab08560d4) — Harvard University, via edX
-- [CS50AI: Introduction to Artificial Intelligence with Python](https://courses.edx.org/certificates/f6c923ae2fed4d5398797b558b361865) — Harvard University, via edX
-- [Building with the Claude API](https://verify.skilljar.com/c/vdj8uzw9sh98) — Anthropic
-- [Introduction to subagents](https://verify.skilljar.com/c/36jdbvjwqvtw) — Anthropic
-- [Introduction to Model Context Protocol](https://verify.skilljar.com/c/r2jikcst3ght) — Anthropic
-- [Claude in Amazon Bedrock](https://verify.skilljar.com/c/h82jts9ow4wa) — Anthropic
-- [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/zs2c7qjf3asz) — Anthropic
-- LinkedIn Premium certificates — see my [LinkedIn profile](https://www.linkedin.com/in/josegonzalezal)
+| Period | Program | School |
+| :--- | :--- | :--- |
+| 2026–present | Higher Vocational Training, Multiplatform Software Development | SaFa Tech Valladolid |
+| 2024–2026 | Higher Vocational Training, Multiplatform Software Development | Centro de FP María Auxiliadora, Salesianas León |
+
+## :scroll: Certifications
+
+**Harvard University (edX)**
+
+- [CS50x: Introduction to Computer Science](https://courses.edx.org/certificates/89b65df8f89442ee8d0baf5ab08560d4)
+- [CS50AI: Introduction to Artificial Intelligence with Python](https://courses.edx.org/certificates/f6c923ae2fed4d5398797b558b361865)
+
+**Anthropic**
+
+- [Building with the Claude API](https://verify.skilljar.com/c/vdj8uzw9sh98)
+- [Introduction to Model Context Protocol](https://verify.skilljar.com/c/r2jikcst3ght)
+- [Introduction to subagents](https://verify.skilljar.com/c/36jdbvjwqvtw)
+- [Claude in Amazon Bedrock](https://verify.skilljar.com/c/h82jts9ow4wa)
+- [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/zs2c7qjf3asz)
 
 <details>
 <summary>More Anthropic Academy certifications</summary>
@@ -81,25 +100,8 @@ Animated steganographic text rendering: characters are encoded as directional mo
 
 </details>
 
----
-
-## :toolbox: Stack
-
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript` · `Python` · `SQL` · `C` · `C++` · `HTML/CSS` |
-| **AI & LLM** | AWS Bedrock (Amazon Nova) · Claude API · Model Context Protocol · agent orchestration · RAG & embeddings · prompt engineering · Langfuse |
-| **Backend & Data** | Next.js · Supabase · PostgreSQL · Trigger.dev · Flask · SQLite |
-| **Infra & Tooling** | Git · Docker · Linux / WSL2 · command-line workflows |
-| **Foundations** | Machine learning · neural networks · NLP · computer vision · reinforcement learning (CS50AI coursework) |
+More certificates are on my [LinkedIn profile](https://www.linkedin.com/in/josegonzalezal).
 
 ---
 
-## :globe_with_meridians: Connect
-
-- [LinkedIn](https://www.linkedin.com/in/josegonzalezal)
-- [ORCID](https://orcid.org/0009-0003-1041-221X)
-
----
-
-*Interested in: applied AI and agent architectures, backend development, and clean cross-platform app design.*
+*Interested in applied AI, agent architectures, backend development and clean cross-platform app design.*
