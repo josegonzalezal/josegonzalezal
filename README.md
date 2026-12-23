@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c770c904-2fae-430f-a8ae-7de2468d7f2c" alt="Portrait of José" width="200">
 </p>
@@ -11,87 +10,79 @@
 
 [LinkedIn](https://www.linkedin.com/in/josegonzalezal) · [ORCID](https://orcid.org/0009-0003-1041-221X) · Spanish (native) · English (C1)
 
-<br clear="right">
-
 ---
 
-## :briefcase: Experience
+## Experience
 
 ### AI Software Engineering Trainee · Nebius
 
 *June–August 2026 · Amsterdam*
 
-Built a production AI application, working on prompt and retrieval design, observability and a reproducible local development stack (Docker, WSL2).
-
-| Layer | Technology |
-| :--- | :--- |
-| Generation and embeddings | AWS Bedrock (Amazon Nova) |
-| Frontend | Next.js, TypeScript |
-| Data and authentication | Supabase |
-| Background jobs | Trigger.dev |
-| Tracing and evaluation | Langfuse |
+- Built a production AI application with **Next.js/TypeScript**, **AWS Bedrock** (Amazon Nova) and **Supabase**.
+- Worked on prompt and retrieval design, plus tracing and evaluation with **Langfuse**.
+- Ran background jobs with **Trigger.dev** and kept the local stack (Docker, WSL2) reproducible.
 
 ---
 
-## :hammer_and_wrench: Projects
+## Projects
 
-### :robot: Multi-agent assistant
+### [Palimpsest](https://github.com/josegonzalezal/palimpsest)
 
-A two-phase agent pattern: a fast model gathers and structures information, then a stronger model audits the draft before it is returned.
+Encryption and steganography that run entirely in the browser, with no server.
 
-- Runs as **Claude Code subagents** (`CLAUDE.md` + `.claude/agents/`, synced with Git).
-- Also ships as a portable single-model system prompt for Claude Projects and other providers.
+- **Argon2id** key derivation and **AES-256-GCM** encryption, with an optional keyfile or passkey as a second factor.
+- Hides encrypted data in PNG images or WAV audio. Work in progress and not yet audited.
 
-### :lock: Palimpsest
+### [Grapher](https://github.com/josegonzalezal/grapher) · [Live demo](https://josegonzalezal.github.io/grapher/)
 
-Password-based encryption hidden inside images.
+A zero-dependency math grapher with 2D, 3D and N-dimensional views and its own expression parser.
 
-- **AES-256-GCM** encrypts the payload, and **LSB embedding** hides it in PNG files.
-- A Next.js/Supabase backend holds a server-side *pepper*, so the ciphertext alone is not enough to recover the message.
+### [YouTube Transcript MCP Server](https://github.com/josegonzalezal/Local-MCP-server)
 
-### :ghost: Ghost Font
+A Python (FastMCP) server that lets AI coding assistants fetch video transcripts.
 
-Animated steganographic text: characters are encoded as directional motion inside a field of binary noise, readable only while moving.
+### Multi-agent assistant
+
+A two-phase agent pattern: a fast model gathers and structures information, then a stronger model audits the draft. It runs as Claude Code subagents or as a portable single-model system prompt.
+
+### Ghost Font
+
+Animated steganographic text, encoded as motion inside binary noise and readable only while moving.
 
 ---
 
-## :toolbox: Stack
+## Stack
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | `TypeScript` `JavaScript` `Python` `SQL` `C` `C++` `HTML/CSS` |
-| **AI and LLMs** | AWS Bedrock, Claude API, Model Context Protocol, agent orchestration, RAG and embeddings, prompt engineering, Langfuse |
-| **Backend and data** | Next.js, Flask, Supabase, PostgreSQL, SQLite, Trigger.dev |
+| **Languages** | `TypeScript` `JavaScript` `Python` `SQL` `Java` `C` `C++` `HTML/CSS` |
+| **AI and LLMs** | AWS Bedrock, Claude API, Model Context Protocol, agent orchestration, RAG and embeddings, prompt engineering |
+| **Backend and data** | Next.js, Flask, Supabase, PostgreSQL, SQLite |
 | **Infrastructure and tooling** | Git, Docker, Linux / WSL2, command line |
 | **Foundations** | Machine learning, neural networks, NLP, computer vision, reinforcement learning (CS50AI coursework) |
 
 ---
 
-## :mortar_board: Education
+## Education
 
 | Period | Program | School |
 | :--- | :--- | :--- |
 | 2026–present | Higher Vocational Training, Multiplatform Software Development | SaFa Tech Valladolid |
 | 2024–2026 | Higher Vocational Training, Multiplatform Software Development | Centro de FP María Auxiliadora, Salesianas León |
 
-## :scroll: Certifications
+## Certifications
 
-**Harvard University (edX)**
-
-- [CS50x: Introduction to Computer Science](https://courses.edx.org/certificates/89b65df8f89442ee8d0baf5ab08560d4)
-- [CS50AI: Introduction to Artificial Intelligence with Python](https://courses.edx.org/certificates/f6c923ae2fed4d5398797b558b361865)
-
-**Anthropic**
-
-- [Building with the Claude API](https://verify.skilljar.com/c/vdj8uzw9sh98)
-- [Introduction to Model Context Protocol](https://verify.skilljar.com/c/r2jikcst3ght)
-- [Introduction to subagents](https://verify.skilljar.com/c/36jdbvjwqvtw)
-- [Claude in Amazon Bedrock](https://verify.skilljar.com/c/h82jts9ow4wa)
-- [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/zs2c7qjf3asz)
+- [CS50x: Introduction to Computer Science](https://courses.edx.org/certificates/89b65df8f89442ee8d0baf5ab08560d4), Harvard (edX)
+- [CS50AI: Introduction to Artificial Intelligence with Python](https://courses.edx.org/certificates/f6c923ae2fed4d5398797b558b361865), Harvard (edX)
+- [Building with the Claude API](https://verify.skilljar.com/c/vdj8uzw9sh98), Anthropic
+- [Introduction to Model Context Protocol](https://verify.skilljar.com/c/r2jikcst3ght), Anthropic
+- [Introduction to subagents](https://verify.skilljar.com/c/36jdbvjwqvtw), Anthropic
 
 <details>
-<summary>More Anthropic Academy certifications</summary>
+<summary>More Anthropic certifications</summary>
 
+- [Claude in Amazon Bedrock](https://verify.skilljar.com/c/h82jts9ow4wa)
+- [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/zs2c7qjf3asz)
 - [Claude Code in Action](https://verify.skilljar.com/c/goxfz5fxcisz)
 - [Introduction to agent skills](https://verify.skilljar.com/c/zpt6pbh8fcsa)
 - [Model Context Protocol: Advanced Topics](https://verify.skilljar.com/c/aq39u7gk4w7h)
