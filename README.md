@@ -8,7 +8,16 @@
 
 > Former AI Software Engineering Trainee at **Nebius** (Amsterdam), now studying Multiplatform Software Development in Spain.
 
-[LinkedIn](https://www.linkedin.com/in/josegonzalezal) · [ORCID](https://orcid.org/0009-0003-1041-221X) · Spanish (native) · English (C1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-José_González-0A66C2)](https://www.linkedin.com/in/josegonzalezal)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1041--221X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1041-221X)
+[![CS50x](https://img.shields.io/badge/Harvard-CS50x-A51C30)](https://courses.edx.org/certificates/89b65df8f89442ee8d0baf5ab08560d4)
+[![CS50AI](https://img.shields.io/badge/Harvard-CS50AI-A51C30)](https://courses.edx.org/certificates/f6c923ae2fed4d5398797b558b361865)
+[![Live demo](https://img.shields.io/badge/Live_demo-Grapher-2ea44f)](https://josegonzalezal.github.io/grapher/)
+![Last commit](https://img.shields.io/github/last-commit/josegonzalezal/palimpsest)
+
+[![Launchpad profile](http://media.launchpad.net/lp-badge-kit/launchpad-badge-w160px.png)](https://launchpad.net/~josegonzalezal)
+
+Spanish (native) · English (C1)
 
 ---
 
