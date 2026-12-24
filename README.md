@@ -9,7 +9,7 @@
 > Former AI Software Engineering Trainee at **Nebius** (Amsterdam), now studying Multiplatform Software Development in Spain.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-José_González-0A66C2)](https://www.linkedin.com/in/josegonzalezal)
-[![Linktree](https://img.shields.io/badge/Linktree-All_my_links-43E55E?logo=linktree&logoColor=white)](https://linktr.ee/YOUR_NAME)
+[![Linktree](https://img.shields.io/badge/Linktree-All_my_links-43E55E?logo=linktree&logoColor=white)](https://linktr.ee/josegonzalezal)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1041--221X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1041-221X)
 
 [![CS50x](https://img.shields.io/badge/Harvard-CS50x-A51C30)](https://courses.edx.org/certificates/89b65df8f89442ee8d0baf5ab08560d4)
@@ -30,6 +30,18 @@ Spanish (native) · English (C1)
 - Built a production AI application with **Next.js/TypeScript**, **AWS Bedrock** (Amazon Nova) and **Supabase**.
 - Worked on prompt and retrieval design, plus tracing and evaluation with **Langfuse**.
 - Ran background jobs with **Trigger.dev** and kept the local stack (Docker, WSL2) reproducible.
+
+### Software Developer Trainee · FSIE-Federación de Sindicatos Independientes de Enseñanza
+
+*May–June 2025 · Castilla and León, Spain*
+
+- **AI Integration & Database Management:** Connected the ChatGPT API with the local database to streamline internal information management and file handling for staff.
+
+### Telecommunications Technician Trainee · Telecomunicaciones Merino S.A.
+
+*March–June 2024 · Castilla and León, Spain*
+
+- **Network & Infrastructure Deployment:** Assisted in installing and configuring structured cabling (fiber optic and UTP), rack cabinets, and local area network (LAN) components.
 
 ---
 
@@ -80,8 +92,9 @@ Animated steganographic text, encoded as motion inside binary noise and readable
 
 | Period | Program | School |
 | :--- | :--- | :--- |
-| 2026–present | Higher Vocational Training, Multiplatform Software Development | SaFa Tech Valladolid |
+| 2026–present | Higher Vocational Training, Multiplatform Software Development | CIFP Sagrada Familia (SAFAtech Valladolid) |
 | 2024–2026 | Higher Vocational Training, Multiplatform Software Development | Centro de FP María Auxiliadora, Salesianas León |
+| 2021–2024 | Intermediate Vocational Training, Telecommunications Installations | Colegio Don Bosco Salesianos León |
 
 ## Certifications
 
