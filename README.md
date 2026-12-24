@@ -9,11 +9,11 @@
 > Former AI Software Engineering Trainee at **Nebius** (Amsterdam), now studying Multiplatform Software Development in Spain.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-José_González-0A66C2)](https://www.linkedin.com/in/josegonzalezal)
+[![Linktree](https://img.shields.io/badge/Linktree-All_my_links-43E55E?logo=linktree&logoColor=white)](https://linktr.ee/YOUR_NAME)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1041--221X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1041-221X)
+
 [![CS50x](https://img.shields.io/badge/Harvard-CS50x-A51C30)](https://courses.edx.org/certificates/89b65df8f89442ee8d0baf5ab08560d4)
 [![CS50AI](https://img.shields.io/badge/Harvard-CS50AI-A51C30)](https://courses.edx.org/certificates/f6c923ae2fed4d5398797b558b361865)
-[![Live demo](https://img.shields.io/badge/Live_demo-Grapher-2ea44f)](https://josegonzalezal.github.io/grapher/)
-![Last commit](https://img.shields.io/github/last-commit/josegonzalezal/palimpsest)
 
 [![Launchpad profile](http://media.launchpad.net/lp-badge-kit/launchpad-badge-w160px.png)](https://launchpad.net/~josegonzalezal)
 
@@ -37,12 +37,16 @@ Spanish (native) · English (C1)
 
 ### [Palimpsest](https://github.com/josegonzalezal/palimpsest)
 
+![Last commit](https://img.shields.io/github/last-commit/josegonzalezal/palimpsest)
+
 Encryption and steganography that run entirely in the browser, with no server.
 
 - **Argon2id** key derivation and **AES-256-GCM** encryption, with an optional keyfile or passkey as a second factor.
 - Hides encrypted data in PNG images or WAV audio. Work in progress and not yet audited.
 
-### [Grapher](https://github.com/josegonzalezal/grapher) · [Live demo](https://josegonzalezal.github.io/grapher/)
+### [Grapher](https://github.com/josegonzalezal/grapher)
+
+[![Live demo](https://img.shields.io/badge/Live_demo-Grapher-2ea44f)](https://josegonzalezal.github.io/grapher/)
 
 A zero-dependency math grapher with 2D, 3D and N-dimensional views and its own expression parser.
 
